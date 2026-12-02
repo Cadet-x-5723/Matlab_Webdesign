@@ -53,36 +53,6 @@ The original MATLAB script is embedded in `src/lib/content.ts`. It can be copied
 - Lucide React
 - `vite-plugin-singlefile`
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js 20 or later
-- npm
-
-### Installation
-
-```powershell
-cd "C:\Users\SREEAANSH BHARDWAJ\Desktop\astra\smart-campus-energy-website"
-npm install
-```
-
-### Development Server
-
-```powershell
-npm run dev
-```
-
-Open the local URL displayed by Vite.
-
-### Production Build
-
-```powershell
-npm run build
-npm run preview
-```
-
-The Vite configuration packages application assets into one HTML file in `dist/`.
 
 ## Project Structure
 
@@ -134,10 +104,4 @@ The downloadable script:
 
 Save the downloaded file with a `.m` extension and run it in MATLAB.
 
-## Team Astra
 
-- Sreeaansh Bhardwaj - Project Lead & UI Architecture
-- Sanjay T D - Problem Framing & Energy Analytics
-- Sanjay Kumar - Numerical Methods Specialist
-- Sonu Kumar - Campus Grid & Systems Analyst
-- Shivsharan - MATLAB Implementation Engineer
