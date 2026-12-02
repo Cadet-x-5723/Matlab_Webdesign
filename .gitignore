@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vercel/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Local reports, archives & OS/editor clutter
+*.docx
+*.pdf
+*.zip
+.vscode/
+.DS_Store
+Thumbs.db
